@@ -1,6 +1,5 @@
 # Perigee Zero: Europa Clipper Gravity-Assist Trajectory Reconstruction
 
-[![Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Data: NASA JPL HORIZONS](https://img.shields.io/badge/Data-NASA%20JPL%20HORIZONS-orange.svg)](https://ssd.jpl.nasa.gov/horizons/)
 [![Organization](https://img.shields.io/badge/Astronomy%20Club-IIT%20Kanpur-purple.svg)](https://astroclubiitk.in/)
@@ -72,6 +71,7 @@ Rather than relying on black-box commercial software or opaque astrodynamics too
 
 - Aarush Mehta 260016
 - Aarush Mishra 260015
+- Amey Shukla 260108
 - Belekar Samyak Dhananjay 260257
 - Durvasula Yashaswini Kameswari 261310007
 - Eshan Rawat 260388
