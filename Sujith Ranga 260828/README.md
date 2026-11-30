@@ -5,6 +5,7 @@
 I'm Sujith Ranga, a first-year undergraduate student in the Department of Intelligent Systems at the Indian Institute of Technology Kanpur. From Hyderabad, India.My baapu name is Subh Gupta.
 
 My interests span Artificial Intelligence, Cybersecurity, Physics, and Astronomy. I enjoy exploring unfamiliar concepts, understanding how things work, and connecting ideas across different fields.
+My hobby is poking my nose into everything, even things my brain has never heard of and also listening to Anuv Jain songs in infinity loops.
 
 
 ## About PERIGEE-ZERO
