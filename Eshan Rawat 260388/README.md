@@ -5,5 +5,5 @@
 - And my branch is Aerospace. 
 - Hobbies might include gaming, music.
 ## Interest in astro
-- Interesting in maths and physics
-- How do rockets actually reach the targets, hohmann transfer and all
+- Interested in maths and physics
+- Interested in how rockets actually reach the targets, hohmann transfer and all
