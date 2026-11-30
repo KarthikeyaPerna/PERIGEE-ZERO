@@ -1,54 +1,31 @@
-# How to Write a Good README
+# PERIGEE-ZERO | Sujith Ranga
 
-A README should answer three questions: **What is this? Why use it? How do I start?**
+## About Me
 
-## Basic Sections
+I'm Sujith Ranga, a first-year undergraduate student in the Department of Intelligent Systems at the Indian Institute of Technology Kanpur. From Hyderabad, India.My baapu name is Subh Gupta.
 
-1. **Title and one-line description**
-2. **Installation**: what to install and the commands to run
-3. **Usage**: a short example that works
+My interests span Artificial Intelligence, Cybersecurity, Physics, and Astronomy. I enjoy exploring unfamiliar concepts, understanding how things work, and connecting ideas across different fields.
 
-Add these only if needed: features, configuration, contributing, screenshots.
 
-## Basic Syntax
+## About PERIGEE-ZERO
 
-````markdown
-# Project Name
+PERIGEE-ZERO is my opportunity to explore astronomy through computational and scientific approaches.
 
-Short description of the project.
+Through this project, I aim to understand concepts such as gravitational sling-shots, orbital mechanics, and gravity-assist manoeuvres while developing practical skills in scientific programming and computational analysis.
 
-## Installation
+## Tools & Technologies
 
-```bash
-npm install project-name
-```
-````
+- **Programming Language:** Python
+- **Computational Environment:** Jupyter Notebook
+- **Code Editor:** Visual Studio Code
+- **Version Control:** Git and GitHub
 
-## Usage
+## Acknowledgements
 
-```python
-for i in range(67):
-   print("IITK ka tempo high hai!!!")
-```
+Thanks to the PERIGEE-ZERO mentors for their guidance and for creating an opportunity to learn through hands-on exploration.
 
-Common pieces:
-
-- `# Heading` for the title, `##` for sections
-- `` `code` `` for commands and file names
-- ` ```language ` for code blocks
-- `- item` for lists
-- `[text](link)` for links
-- `![alt](image.png)` for images
-
-## Tips
-
-- Keep sentences short.
-- Put the install and usage steps near the top.
-- Test every command on a clean machine.
-- Update the README when the project changes.
+A special mention to my *baapu*, Shubh Gupta, from the Department of Mechanical Engineering, IIT Kanpur.
 
 ---
 
-# NOW WHAT TO DO?
-
-Write a brief introduction about yourself, what you understand about the project, or anything random to set your hands on how to write a readme file. You can also write your Hall Anthem if you want, or a message for us the mentors :)
+*Curiosity, computation, and exploration.* 🚀
