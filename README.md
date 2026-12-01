@@ -71,6 +71,7 @@ Rather than relying on black-box commercial software or opaque astrodynamics too
 
 - Aarush Mehta 260016
 - Aarush Mishra 260015
+- Abhigyan Singh Bhadauria 260030
 - Amey Shukla 260108
 - Belekar Samyak Dhananjay 260257
 - Durvasula Yashaswini Kameswari 261310007
