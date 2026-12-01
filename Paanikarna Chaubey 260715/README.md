@@ -52,3 +52,11 @@ Common pieces:
 # NOW WHAT TO DO?
 
 Write a brief introduction about yourself, what you understand about the project, or anything random to set your hands on how to write a readme file. You can also write your Hall Anthem if you want, or a message for us the mentors :)
+
+## About Me
+
+- I am **Paanikarna Chaubey** from Indore, Madhya Pradesh.
+- My department is Economics.
+- My Bapu's name is **Vivek Kumar Arya**.
+- My major hobbies include playing football, watching anime and playing flute.
+- I got my interest in astronomy from watching yt videos and watching planet conjuctions visible to naked eye.
