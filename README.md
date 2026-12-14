@@ -90,7 +90,15 @@ Rather than relying on black-box commercial software or opaque astrodynamics too
 
 ---
 
-## 4. References & Attribution
+## 4. Relevant Links
+
+- Project Report: https://www.overleaf.com/project/6b1d2d9bf68266d0891d349a/share#c8ef4e7ac9737ebb1bf8c26ce242e53a1cc8f973ef59689c
+- Project Presentation: https://canva.link/5jqmua4xidubahh
+- Project HTML: https://sayantanmondal1317.github.io/PERIGEE-ZERO/
+
+---
+
+## 5. References & Attribution
 
 - **Mission Data**: Courtesy of NASA / Jet Propulsion Laboratory (JPL) Solar System Dynamics Group ([HORIZONS System](https://ssd.jpl.nasa.gov/horizons/)).
 - **Mission Information**: NASA Science Europa Clipper Mission ([science.nasa.gov](https://science.nasa.gov/mission/europa-clipper/)).
