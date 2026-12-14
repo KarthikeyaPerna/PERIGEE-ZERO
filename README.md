@@ -3,6 +3,9 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Data: NASA JPL HORIZONS](https://img.shields.io/badge/Data-NASA%20JPL%20HORIZONS-orange.svg)](https://ssd.jpl.nasa.gov/horizons/)
 [![Organization](https://img.shields.io/badge/Astronomy%20Club-IIT%20Kanpur-purple.svg)](https://astroclubiitk.in/)
+[![Project Report](https://img.shields.io/badge/Project-Report-red.svg)](https://www.overleaf.com/project/6b1d2d9bf68266d0891d349a/share#c8ef4e7ac9737ebb1bf8c26ce242e53a1cc8f973ef59689c)
+[![Project Presentation](https://img.shields.io/badge/Project-Presentation-blue.svg)](https://canva.link/5jqmua4xidubahh)
+[![Project Webpage](https://img.shields.io/badge/Project-Webpage-green.svg)](https://sayantanmondal1317.github.io/PERIGEE-ZERO/)
 
 > **Winter Project 2026 · Astronomy Club, IIT Kanpur**  
 > An interactive computational astrodynamics curriculum reverse-engineering NASA’s **Europa Clipper Mars–Earth Gravity-Assist (MEGA)** trajectory using real JPL HORIZONS ephemeris data.
@@ -90,15 +93,7 @@ Rather than relying on black-box commercial software or opaque astrodynamics too
 
 ---
 
-## 4. Relevant Links
-
-- Project Report: https://www.overleaf.com/project/6b1d2d9bf68266d0891d349a/share#c8ef4e7ac9737ebb1bf8c26ce242e53a1cc8f973ef59689c
-- Project Presentation: https://canva.link/5jqmua4xidubahh
-- Project HTML: https://sayantanmondal1317.github.io/PERIGEE-ZERO/
-
----
-
-## 5. References & Attribution
+## 4. References & Attribution
 
 - **Mission Data**: Courtesy of NASA / Jet Propulsion Laboratory (JPL) Solar System Dynamics Group ([HORIZONS System](https://ssd.jpl.nasa.gov/horizons/)).
 - **Mission Information**: NASA Science Europa Clipper Mission ([science.nasa.gov](https://science.nasa.gov/mission/europa-clipper/)).
